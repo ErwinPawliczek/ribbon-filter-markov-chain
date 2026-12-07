@@ -1,0 +1,10 @@
+1024 1001 0 p_span=0.0275549 dep_per_build=0.1047
+1024 999 0 p_span=0.0169655 dep_per_build=0.0583
+1024 997 0 p_span=0.0105186 dep_per_build=0.0280
+1024 995 0 p_span=0.0075325 dep_per_build=0.0280
+1024 993 0 p_span=0.0052275 dep_per_build=0.0165
+1024 991 0 p_span=0.00301775 dep_per_build=0.0097
+1024 989 0 p_span=0.00175087 dep_per_build=0.0050
+1024 985 0 p_span=0.00060425 dep_per_build=0.0005
+1024 981 0 p_span=0.000506125 dep_per_build=0.0020
+1024 977 0 p_span=8.825e-05 dep_per_build=0.0008

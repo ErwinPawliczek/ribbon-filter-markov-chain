@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# build products and regenerated scratch
+code/lawtest
+code/sim_addtillfail
+code/qmodel
+code/homog
+code/hole
+code/coin_sim
+code/pf
+code/real_vs_reimpl
+code/rocksdb_src/
+data/raw/addtillfail_N/
+results/*.pkl

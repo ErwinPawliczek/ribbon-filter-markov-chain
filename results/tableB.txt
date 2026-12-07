@@ -1,0 +1,79 @@
+w=128 s=0 m=2^14 d=0.5    n_rocks=    16202 measured=0.4920 [0.4851,0.4990] chain=0.4978
+w=128 s=0 m=2^14 d=0.05   n_rocks=    15966 measured=0.0499 [0.0469,0.0530] chain=0.0502
+w=128 s=0 m=2^14 d=0.001  n_rocks=    15629 measured=0.0006 [0.0003,0.0011] chain=0.0008
+w=128 s=0 m=2^15 d=0.5    n_rocks=    32305 measured=0.4993 [0.4923,0.5063] chain=0.4948
+w=128 s=0 m=2^15 d=0.05   n_rocks=    31828 measured=0.0466 [0.0437,0.0496] chain=0.0483
+w=128 s=0 m=2^15 d=0.001  n_rocks=    31199 measured=0.0014 [0.0009,0.0020] chain=0.0010
+w=128 s=0 m=2^16 d=0.5    n_rocks=    64383 measured=0.4955 [0.4885,0.5025] chain=0.4988
+w=128 s=0 m=2^16 d=0.05   n_rocks=    63447 measured=0.0474 [0.0444,0.0504] chain=0.0491
+w=128 s=0 m=2^16 d=0.001  n_rocks=    62307 measured=0.0018 [0.0013,0.0025] chain=0.0014
+w=128 s=0 m=2^17 d=0.5    n_rocks=   128274 measured=0.4878 [0.4739,0.5018] chain=0.4974
+w=128 s=0 m=2^17 d=0.05   n_rocks=   126506 measured=0.0500 [0.0441,0.0564] chain=0.0531
+w=128 s=0 m=2^18 d=0.5    n_rocks=   255597 measured=0.5082 [0.4942,0.5221] chain=0.5052
+w=128 s=0 m=2^18 d=0.05   n_rocks=   252087 measured=0.0552 [0.0490,0.0619] chain=0.0517
+w=128 s=0 m=2^20 d=0.5    n_rocks=  1014869 measured=0.5105 [0.4883,0.5326] chain=0.5139
+w=128 s=0 m=2^20 d=0.05   n_rocks=  1001033 measured=0.0390 [0.0309,0.0484] chain=0.0483
+w=128 s=0 m=2^22 d=0.5    n_rocks=  4029835 measured=0.5180 [0.4732,0.5626] chain=0.5064
+w=128 s=0 m=2^22 d=0.05   n_rocks=  3975292 measured=0.0400 [0.0246,0.0611] chain=0.0442
+w=128 s=0 m=2^24 d=0.5    n_rocks= 16002492 measured=0.4600 [0.3895,0.5317] chain=0.4845
+w=128 s=0 m=2^24 d=0.05   n_rocks= 15787450 measured=0.0400 [0.0174,0.0773] chain=0.0396
+w=128 s=0 m=2^26 d=0.5    n_rocks= 63549297 measured=0.4792 [0.3329,0.6281] chain=0.4531
+w=128 s=1 m=2^14 d=0.5    n_rocks=    16244 measured=0.4988 [0.4918,0.5057] chain=0.4955
+w=128 s=1 m=2^14 d=0.05   n_rocks=    16005 measured=0.0500 [0.0471,0.0532] chain=0.0494
+w=128 s=1 m=2^14 d=0.001  n_rocks=    15652 measured=0.0009 [0.0005,0.0014] chain=0.0007
+w=128 s=1 m=2^15 d=0.5    n_rocks=    32349 measured=0.4995 [0.4925,0.5064] chain=0.4953
+w=128 s=1 m=2^15 d=0.05   n_rocks=    31869 measured=0.0488 [0.0459,0.0519] chain=0.0486
+w=128 s=1 m=2^15 d=0.001  n_rocks=    31262 measured=0.0016 [0.0011,0.0023] chain=0.0012
+w=128 s=1 m=2^16 d=0.5    n_rocks=    64426 measured=0.5009 [0.4939,0.5078] chain=0.4980
+w=128 s=1 m=2^16 d=0.05   n_rocks=    63492 measured=0.0491 [0.0462,0.0522] chain=0.0499
+w=128 s=1 m=2^16 d=0.001  n_rocks=    62462 measured=0.0015 [0.0010,0.0021] chain=0.0021
+w=128 s=1 m=2^17 d=0.5    n_rocks=   128307 measured=0.4920 [0.4781,0.5060] chain=0.4926
+w=128 s=1 m=2^17 d=0.05   n_rocks=   126536 measured=0.0520 [0.0460,0.0585] chain=0.0525
+w=128 s=1 m=2^18 d=0.5    n_rocks=   255662 measured=0.5238 [0.5098,0.5377] chain=0.5106
+w=128 s=1 m=2^18 d=0.05   n_rocks=   252148 measured=0.0514 [0.0454,0.0579] chain=0.0527
+w=128 s=1 m=2^20 d=0.5    n_rocks=  1015127 measured=0.5165 [0.4943,0.5386] chain=0.5281
+w=128 s=1 m=2^20 d=0.05   n_rocks=  1001276 measured=0.0515 [0.0422,0.0621] chain=0.0504
+w=128 s=1 m=2^22 d=0.5    n_rocks=  4030853 measured=0.5300 [0.4852,0.5745] chain=0.5231
+w=128 s=1 m=2^22 d=0.05   n_rocks=  3976249 measured=0.0480 [0.0310,0.0706] chain=0.0463
+w=128 s=1 m=2^24 d=0.5    n_rocks= 16006504 measured=0.4700 [0.3992,0.5417] chain=0.5018
+w=128 s=1 m=2^24 d=0.05   n_rocks= 15791222 measured=0.0200 [0.0055,0.0504] chain=0.0416
+w= 64 s=0 m=2^14 d=0.5    n_rocks=    15778 measured=0.4905 [0.4835,0.4975] chain=0.4976 <-- outside
+w= 64 s=0 m=2^14 d=0.05   n_rocks=    15312 measured=0.0498 [0.0468,0.0529] chain=0.0508
+w= 64 s=0 m=2^14 d=0.001  n_rocks=    14592 measured=0.0008 [0.0005,0.0013] chain=0.0005
+w= 64 s=0 m=2^15 d=0.5    n_rocks=    31306 measured=0.4973 [0.4903,0.5043] chain=0.4962
+w= 64 s=0 m=2^15 d=0.05   n_rocks=    30395 measured=0.0451 [0.0423,0.0481] chain=0.0499 <-- outside
+w= 64 s=0 m=2^15 d=0.001  n_rocks=    29160 measured=0.0009 [0.0006,0.0015] chain=0.0010
+w= 64 s=0 m=2^16 d=0.5    n_rocks=    62115 measured=0.4906 [0.4836,0.4976] chain=0.4964
+w= 64 s=0 m=2^16 d=0.05   n_rocks=    60321 measured=0.0461 [0.0433,0.0491] chain=0.0481
+w= 64 s=0 m=2^16 d=0.001  n_rocks=    57745 measured=0.0007 [0.0004,0.0012] chain=0.0007
+w= 64 s=0 m=2^17 d=0.5    n_rocks=   123284 measured=0.5066 [0.4926,0.5206] chain=0.5039
+w= 64 s=0 m=2^17 d=0.05   n_rocks=   119813 measured=0.0442 [0.0387,0.0503] chain=0.0500
+w= 64 s=0 m=2^18 d=0.5    n_rocks=   244657 measured=0.5012 [0.4872,0.5152] chain=0.5030
+w= 64 s=0 m=2^18 d=0.05   n_rocks=   237821 measured=0.0516 [0.0456,0.0581] chain=0.0485
+w= 64 s=0 m=2^20 d=0.5    n_rocks=   963701 measured=0.4935 [0.4714,0.5157] chain=0.4931
+w= 64 s=0 m=2^20 d=0.05   n_rocks=   937172 measured=0.0445 [0.0359,0.0545] chain=0.0455
+w= 64 s=0 m=2^22 d=0.5    n_rocks=  3796879 measured=0.4440 [0.3999,0.4888] chain=0.4748
+w= 64 s=0 m=2^22 d=0.05   n_rocks=  3693887 measured=0.0440 [0.0278,0.0659] chain=0.0425
+w= 64 s=0 m=2^24 d=0.5    n_rocks= 14962674 measured=0.4550 [0.3846,0.5267] chain=0.4528
+w= 64 s=0 m=2^24 d=0.05   n_rocks= 14562652 measured=0.0450 [0.0208,0.0837] chain=0.0400
+w= 64 s=0 m=2^26 d=0.5    n_rocks= 58977556 measured=0.4375 [0.2948,0.5882] chain=0.4308
+w= 64 s=1 m=2^14 d=0.5    n_rocks=    15798 measured=0.4958 [0.4888,0.5027] chain=0.4951
+w= 64 s=1 m=2^14 d=0.05   n_rocks=    15331 measured=0.0507 [0.0477,0.0538] chain=0.0509
+w= 64 s=1 m=2^14 d=0.001  n_rocks=    14618 measured=0.0008 [0.0005,0.0014] chain=0.0006
+w= 64 s=1 m=2^15 d=0.5    n_rocks=    31330 measured=0.4975 [0.4906,0.5045] chain=0.4989
+w= 64 s=1 m=2^15 d=0.05   n_rocks=    30405 measured=0.0497 [0.0467,0.0528] chain=0.0488
+w= 64 s=1 m=2^15 d=0.001  n_rocks=    29142 measured=0.0006 [0.0003,0.0011] chain=0.0009
+w= 64 s=1 m=2^16 d=0.5    n_rocks=    62134 measured=0.4979 [0.4909,0.5048] chain=0.4957
+w= 64 s=1 m=2^16 d=0.05   n_rocks=    60376 measured=0.0502 [0.0472,0.0533] chain=0.0510
+w= 64 s=1 m=2^16 d=0.001  n_rocks=    57838 measured=0.0004 [0.0002,0.0008] chain=0.0008 <-- outside
+w= 64 s=1 m=2^17 d=0.5    n_rocks=   123255 measured=0.4778 [0.4639,0.4918] chain=0.4919 <-- outside
+w= 64 s=1 m=2^17 d=0.05   n_rocks=   119835 measured=0.0508 [0.0449,0.0573] chain=0.0502
+w= 64 s=1 m=2^18 d=0.5    n_rocks=   244600 measured=0.4968 [0.4828,0.5108] chain=0.4933
+w= 64 s=1 m=2^18 d=0.05   n_rocks=   237866 measured=0.0462 [0.0405,0.0524] chain=0.0491
+w= 64 s=1 m=2^20 d=0.5    n_rocks=   963480 measured=0.4825 [0.4604,0.5047] chain=0.4852
+w= 64 s=1 m=2^20 d=0.05   n_rocks=   937348 measured=0.0435 [0.0350,0.0534] chain=0.0462
+w= 64 s=1 m=2^22 d=0.5    n_rocks=  3796020 measured=0.4720 [0.4275,0.5168] chain=0.4674
+w= 64 s=1 m=2^22 d=0.05   n_rocks=  3694570 measured=0.0560 [0.0375,0.0799] chain=0.0433
+w= 64 s=1 m=2^24 d=0.5    n_rocks= 14959336 measured=0.4300 [0.3604,0.5017] chain=0.4456
+w= 64 s=1 m=2^24 d=0.05   n_rocks= 14565307 measured=0.0200 [0.0055,0.0504] chain=0.0407
+Table B: chain inside measured 95% CI: 74/78

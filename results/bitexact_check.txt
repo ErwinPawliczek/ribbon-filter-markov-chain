@@ -1,0 +1,25 @@
+W=64 smash=0 firstone=1 m=256 trials=300 mismatches=0 mean_added=249.99 ovr=1.02404
+W=64 smash=1 firstone=1 m=256 trials=300 mismatches=0 mean_added=254.28 ovr=1.00678
+W=128 smash=0 firstone=1 m=256 trials=300 mismatches=0 mean_added=253.22 ovr=1.01099
+W=128 smash=1 firstone=1 m=256 trials=300 mismatches=0 mean_added=254.26 ovr=1.00684
+W=32 smash=0 firstone=1 m=256 trials=300 mismatches=0 mean_added=243.51 ovr=1.05128
+W=64 smash=1 firstone=0 m=256 trials=300 mismatches=0 mean_added=254.37 ovr=1.00639
+W=64 smash=0 firstone=1 m=1024 trials=300 mismatches=0 mean_added=1001.31 ovr=1.02266
+W=64 smash=1 firstone=1 m=1024 trials=300 mismatches=0 mean_added=1016.05 ovr=1.00783
+W=128 smash=0 firstone=1 m=1024 trials=300 mismatches=0 mean_added=1013.06 ovr=1.01080
+W=128 smash=1 firstone=1 m=1024 trials=300 mismatches=0 mean_added=1022.45 ovr=1.00152
+W=32 smash=0 firstone=1 m=1024 trials=300 mismatches=0 mean_added=962.13 ovr=1.06430
+W=64 smash=1 firstone=0 m=1024 trials=300 mismatches=0 mean_added=1015.52 ovr=1.00835
+W=64 smash=0 firstone=1 m=4096 trials=300 mismatches=0 mean_added=3984.16 ovr=1.02807
+W=64 smash=1 firstone=1 m=4096 trials=300 mismatches=0 mean_added=4008.52 ovr=1.02182
+W=128 smash=0 firstone=1 m=4096 trials=300 mismatches=0 mean_added=4056.45 ovr=1.00975
+W=128 smash=1 firstone=1 m=4096 trials=300 mismatches=0 mean_added=4085.12 ovr=1.00266
+W=32 smash=0 firstone=1 m=4096 trials=300 mismatches=0 mean_added=3739.18 ovr=1.09543
+W=64 smash=1 firstone=0 m=4096 trials=300 mismatches=0 mean_added=4005.32 ovr=1.02264
+W=64 smash=0 firstone=1 m=65536 trials=300 mismatches=0 mean_added=61991.53 ovr=1.05718
+W=64 smash=1 firstone=1 m=65536 trials=300 mismatches=0 mean_added=61992.34 ovr=1.05716
+W=128 smash=0 firstone=1 m=65536 trials=300 mismatches=0 mean_added=64277.67 ovr=1.01958
+W=128 smash=1 firstone=1 m=65536 trials=300 mismatches=0 mean_added=64333.61 ovr=1.01869
+W=32 smash=0 firstone=1 m=65536 trials=300 mismatches=0 mean_added=55867.27 ovr=1.17307
+W=64 smash=1 firstone=0 m=65536 trials=300 mismatches=0 mean_added=61851.48 ovr=1.05957
+TOTAL mismatching trials: 0

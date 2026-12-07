@@ -1,0 +1,16 @@
+w=128 delta=0.5: points=12, chain inside sim 95% CI: 9/12; m>=2^14: 8/8, max|chain-sim|=0.032pp; max|chain-RocksDB table| (m>=2^14, <=2^17)=0.009pp
+w=128 delta=0.05: points=12, chain inside sim 95% CI: 11/12; m>=2^14: 8/8, max|chain-sim|=0.129pp; max|chain-RocksDB table| (m>=2^14, <=2^17)=0.034pp
+w=64 delta=0.5: points=12, chain inside sim 95% CI: 11/12; m>=2^14: 8/8, max|chain-sim|=0.129pp; max|chain-RocksDB table| (m>=2^14, <=2^17)=0.013pp
+w=64 delta=0.05: points=12, chain inside sim 95% CI: 11/12; m>=2^14: 7/8, max|chain-sim|=0.161pp; max|chain-RocksDB table| (m>=2^14, <=2^17)=0.044pp
+theta=0.04 eps=0.0203 kappa=0.042+-0.000 min(theta,ln2)=0.040 2eps=0.041
+theta=0.07 eps=0.0358 kappa=0.070+-0.001 min(theta,ln2)=0.070 2eps=0.072
+theta=0.10 eps=0.0517 kappa=0.101+-0.001 min(theta,ln2)=0.100 2eps=0.103
+theta=0.15 eps=0.0789 kappa=0.152+-0.002 min(theta,ln2)=0.150 2eps=0.158
+theta=0.20 eps=0.1070 kappa=0.197+-0.002 min(theta,ln2)=0.200 2eps=0.214
+theta=0.30 eps=0.1662 kappa=0.299+-0.003 min(theta,ln2)=0.300 2eps=0.332
+theta=0.40 eps=0.2296 kappa=0.400+-0.004 min(theta,ln2)=0.400 2eps=0.459
+theta=0.50 eps=0.2974 kappa=0.493+-0.006 min(theta,ln2)=0.500 2eps=0.595
+theta=0.60 eps=0.3702 kappa=0.578+-0.007 min(theta,ln2)=0.600 2eps=0.740
+theta=0.70 eps=0.4482 kappa=0.643+-0.008 min(theta,ln2)=0.693 2eps=0.896
+theta=0.80 eps=0.5319 kappa=0.659+-0.010 min(theta,ln2)=0.693 2eps=1.064
+theta=1.00 eps=0.7183 kappa=0.718+-0.022 min(theta,ln2)=0.693 2eps=1.437

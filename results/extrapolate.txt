@@ -1,0 +1,20 @@
+== eps*(2^30), closed form minus RocksDB GetFactorForLarge (percentage points) ==
+w=128 delta=0.5    smash=0: closed form   6.930%  RocksDB   7.121%  diff -0.191pp
+w=128 delta=0.5    smash=1: closed form   6.930%  RocksDB   7.095%  diff -0.165pp
+w=128 delta=0.05   smash=0: closed form   8.233%  RocksDB   8.549%  diff -0.316pp
+w=128 delta=0.05   smash=1: closed form   8.233%  RocksDB   8.524%  diff -0.291pp
+w=128 delta=0.001  smash=0: closed form  10.201%  RocksDB  10.754%  diff -0.553pp
+w=128 delta=0.001  smash=1: closed form  10.201%  RocksDB  10.562%  diff -0.361pp
+w= 64 delta=0.5    smash=0: closed form  16.728%  RocksDB  17.107%  diff -0.379pp
+w= 64 delta=0.5    smash=1: closed form  16.728%  RocksDB  17.132%  diff -0.404pp
+w= 64 delta=0.05   smash=0: closed form  19.774%  RocksDB  20.187%  diff -0.413pp
+w= 64 delta=0.05   smash=1: closed form  19.774%  RocksDB  20.166%  diff -0.392pp
+w= 64 delta=0.001  smash=0: closed form  24.536%  RocksDB  24.684%  diff -0.148pp
+w= 64 delta=0.001  smash=1: closed form  24.536%  RocksDB  24.833%  diff -0.297pp
+range of diff: -0.553 .. -0.148 pp
+
+== cost per doubling, eps*(2^(k+1)) - eps*(2^k), in percentage points (smash=0), vs RocksDB GetFactorPerPow2 ==
+w=128 delta=0.5    2^20: 0.3819  2^24: 0.3580  2^28: 0.3494   RocksDB GetFactorPerPow2 = 0.38pp
+w=128 delta=0.001  2^20: 0.3477  2^24: 0.3462  2^28: 0.3467   RocksDB GetFactorPerPow2 = 0.38pp
+w= 64 delta=0.5    2^20: 0.8042  2^24: 0.7909  2^28: 0.7972   RocksDB GetFactorPerPow2 = 0.83pp
+w= 64 delta=0.001  2^20: 0.8021  2^24: 0.8212  2^28: 0.8475   RocksDB GetFactorPerPow2 = 0.83pp

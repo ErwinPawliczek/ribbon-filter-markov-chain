@@ -1,0 +1,24 @@
+lt_w32_3700.txt # W=32 m=2^12 n=3700 T=20000  survived_runs=13839
+  kill law first=1: chi2=10.1 dof=16 p=0.861 max|z|=1.90
+  kill law first=0: chi2=12.7 dof=15 p=0.622 max|z|=2.19
+  empty law (N0=1) set=pre-first-dep: chi2=41.0 dof=42 p=0.515 max|z|=2.18
+  empty law (N0=1) set=fully-surviving runs: chi2=29.3 dof=42 p=0.931 max|z|=2.42
+  empty with >=1 arrival (should be 0): violations=0
+lt_w32_3900.txt # W=32 m=2^12 n=3900 T=20000  survived_runs=1386
+  kill law first=1: chi2=21.5 dof=16 p=0.159 max|z|=3.11
+  kill law first=0: chi2=19.0 dof=15 p=0.215 max|z|=2.12
+  empty law (N0=1) set=pre-first-dep: chi2=53.0 dof=42 p=0.119 max|z|=2.91
+  empty law (N0=1) set=fully-surviving runs: chi2=46.8 dof=36 p=0.107 max|z|=2.06
+  empty with >=1 arrival (should be 0): violations=0
+lt_w64_3950.txt # W=64 m=2^12 n=3950 T=10000  survived_runs=7813
+  kill law first=1: chi2=19.0 dof=12 p=0.089 max|z|=2.42
+  kill law first=0: chi2=11.1 dof=12 p=0.517 max|z|=2.43
+  empty law (N0=1) set=pre-first-dep: chi2=37.3 dof=42 p=0.675 max|z|=2.64
+  empty law (N0=1) set=fully-surviving runs: chi2=38.8 dof=42 p=0.611 max|z|=2.47
+  empty with >=1 arrival (should be 0): violations=0
+lt_w64_4020.txt # W=64 m=2^12 n=4020 T=10000  survived_runs=3529
+  kill law first=1: chi2=14.3 dof=14 p=0.429 max|z|=2.23
+  kill law first=0: chi2=12.1 dof=13 p=0.520 max|z|=2.24
+  empty law (N0=1) set=pre-first-dep: chi2=44.1 dof=41 p=0.341 max|z|=2.92
+  empty law (N0=1) set=fully-surviving runs: chi2=24.8 dof=38 p=0.951 max|z|=2.35
+  empty with >=1 arrival (should be 0): violations=0

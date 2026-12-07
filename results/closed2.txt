@@ -1,0 +1,10 @@
+closed form (no chain), Lambert-W-free numerical inversion of Lam; strict = inside [lo,hi], widened = +-0.005pp
+  m>=2^20, w in {64,128}: cells=54 strict=53 widened=54 max|dev|=0.415pp
+  m>=2^18, w in {64,128}: cells=74 strict=70 widened=71 max|dev|=0.415pp
+  m>=2^17, w in {64,128}: cells=94 strict=87 widened=88 max|dev|=0.415pp
+  m>=2^14, w in {64,128}: cells=166 strict=120 widened=122 max|dev|=1.037pp
+pure Lambert-W form (bulk only, no start-up/smash/fixed-n terms), smash=0 cells:
+  m>=2^24: cells=10 inside CI=10 max|dev|=0.260pp mean dev=+0.056pp
+  m>=2^22: cells=18 inside CI=18 max|dev|=0.260pp mean dev=+0.058pp
+  m>=2^20: cells=28 inside CI=26 max|dev|=0.260pp mean dev=+0.062pp
+  m>=2^18: cells=38 inside CI=36 max|dev|=0.260pp mean dev=+0.043pp

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this chain, derivation or data, please cite it as below."
+title: "ribbon-filter-markov-chain: a zero-fit Markov chain for the construction-failure overhead of RocksDB's standard Ribbon filter"
+type: software
+authors:
+  - family-names: Pawliczek
+    given-names: Erwin
+    alias: ErwinPawliczek
+date-released: 2026-12-07
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/ErwinPawliczek/ribbon-filter-markov-chain"
+abstract: >-
+  A (w+1)-state queue Markov chain with no fitted parameters that predicts the construction-failure
+  overhead of RocksDB's standard Ribbon filter, matching the hand-tuned ribbon_config tables and a bit-exact
+  reimplementation. The Dietzfelbinger-Walzer bounds Pr[slot empty] <= 2^-k and Pr[insertion fails] <= 2^-k are
+  equalities with the exact Q-dependent expressions; the decay rate is min(theta, ln 2) (asymptotic shape).
+  The Markov property is numerically verified, not proved. Code is MIT-licensed; text, data and figures are CC-BY-4.0.
+keywords:
+  - Ribbon filter
+  - RocksDB
+  - Markov chain
+  - banding
+  - Lundberg root

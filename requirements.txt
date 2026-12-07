@@ -1,0 +1,4 @@
+# Versions used to produce the data and figures here (Python 3.13; g++ with OpenMP; git for the RocksDB check).
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2

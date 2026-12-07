@@ -1,0 +1,18 @@
+w= 16 smash=0 m<2^14   cells=  2 strict=  2 widened=  2 max|dev|=  0.655pp mean dev=+0.420pp
+w= 16 smash=0 m>=2^14  cells=  6 strict=  6 widened=  6 max|dev|=986.759pp mean dev=+185.633pp
+w= 16 smash=1 m<2^14   cells=  3 strict=  2 widened=  3 max|dev|=  4.287pp mean dev=-1.764pp
+w= 16 smash=1 m>=2^14  cells=  3 strict=  3 widened=  3 max|dev|=1077.980pp mean dev=+420.677pp
+w= 32 smash=0 m<2^14   cells=  1 strict=  1 widened=  1 max|dev|=  0.365pp mean dev=-0.365pp
+w= 32 smash=0 m>=2^14  cells=  3 strict=  3 widened=  3 max|dev|=  0.627pp mean dev=-0.308pp
+w= 32 smash=1 m<2^14   cells=  2 strict=  1 widened=  2 max|dev|=  0.704pp mean dev=-0.352pp
+w= 32 smash=1 m>=2^14  cells=  3 strict=  3 widened=  3 max|dev|=  0.081pp mean dev=+0.044pp
+w= 64 smash=0 m<2^14   cells=  6 strict=  5 widened=  6 max|dev|=  0.409pp mean dev=-0.171pp
+w= 64 smash=0 m>=2^14  cells=  7 strict=  7 widened=  7 max|dev|=  0.129pp mean dev=+0.052pp
+w= 64 smash=1 m<2^14   cells=  6 strict=  3 widened=  6 max|dev|=  0.537pp mean dev=-0.135pp
+w= 64 smash=1 m>=2^14  cells=  8 strict=  6 widened=  8 max|dev|=  0.230pp mean dev=-0.037pp
+w=128 smash=0 m<2^14   cells=  3 strict=  3 widened=  3 max|dev|=  0.384pp mean dev=-0.138pp
+w=128 smash=0 m>=2^14  cells=  9 strict=  8 widened=  8 max|dev|=  0.129pp mean dev=+0.030pp
+w=128 smash=1 m<2^14   cells=  1 strict=  1 widened=  1 max|dev|=  0.008pp mean dev=+0.008pp
+w=128 smash=1 m>=2^14  cells=  9 strict=  9 widened=  9 max|dev|=  0.037pp mean dev=-0.011pp
+TOTAL m<2^14: cells=24 strict-inside=18 widened-inside=24
+TOTAL m>=2^14: cells=48 strict-inside=45 widened-inside=47

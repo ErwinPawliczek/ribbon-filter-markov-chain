@@ -30,7 +30,9 @@ python3 code/gcheck.py > results/gcheck.txt
 python3 code/above_ln2.py > results/above_ln2.txt
 python3 code/fixed_n_effect.py > results/fixed_n_effect.txt
 python3 code/extrapolate.py > results/extrapolate.txt
-echo "== 8. chain curves and figures"
+echo "== 8. large filters (2^27..2^30): score the measured N in data/large against chain / closed form / RocksDB"
+python3 code/large_m.py --procs "$PROCS" --reuse-curves > /dev/null && python3 code/make_fig3.py > /dev/null && echo "   see results/large_m.txt"
+echo "== 9. chain curves and figures"
 python3 code/chain_curves.py && python3 code/make_figures.py > /dev/null
 if [ "${1:-}" = "--full" ]; then
   echo "== full: all 692 Table-A cells"; python3 code/runA2.py --full --procs "$PROCS" --out results/chainA_full.pkl

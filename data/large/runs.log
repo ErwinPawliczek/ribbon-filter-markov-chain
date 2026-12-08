@@ -1,0 +1,9 @@
+started w=128 s=0 k=30 T=60 seed=30001 threads=3 pid=380452
+started w=128 s=0 k=28 T=200 seed=28001 threads=3 pid=380459
+started w=64 s=0 k=28 T=200 seed=28064 threads=2 pid=380466
+started w=64 s=0 k=30 T=30 seed=30064 threads=1 pid=380472
+started node=0 w=128 s=0 k=30 T=60 seed=30002 threads=2 pid=380647
+started node=0 w=128 s=0 k=29 T=120 seed=29001 threads=2 pid=380653
+started node=0 w=128 s=0 k=27 T=300 seed=27001 threads=2 pid=380659
+started node=1 w=64 s=0 k=29 T=120 seed=29064 threads=2 pid=402124
+started node=0 w=128 s=0 k=30 T=40 seed=30003 threads=2 pid=402130

@@ -14,3 +14,5 @@ code/real_vs_reimpl
 code/rocksdb_src/
 data/raw/addtillfail_N/
 results/*.pkl
+code/large/sim_large
+code/large/cfg

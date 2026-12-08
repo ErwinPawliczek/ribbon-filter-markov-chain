@@ -29,3 +29,13 @@ Run everything from the repo root with `./reproduce.sh` (or `PROCS=4 ./reproduce
 | `chain_curves.py`, `make_figures.py` | chain curves for fig1; both figures. |
 | `targets.py`, `expA.py`, `fitA.py` | build the TARGETS data from raw $`N`$ samples; decay-rate experiment and fit. |
 | `smallcurve.py`, `scoresmall.py` | older small-width scripts; not used by `reproduce.sh`. |
+
+## Large filters (2^27 to 2^30 slots)
+| file | what |
+|---|---|
+| `large/common_hp.h` | `common.h` with the slot arrays allocated by `mmap` + transparent huge pages; banding logic unchanged (gives the same N as `sim_addtillfail` for the same seed). |
+| `large/sim_large.cc` | add-till-failure sampler for large m; appends `trial N seconds` per finished trial. `sim_large W smash log2m trials seed outfile`. Memory is 17 bytes per slot per thread at w=128 (17 GB at 2^30). |
+| `large/run.sh` | how the runs were launched (`nice -n 10`, `numactl`, one output file per run). |
+| `large/rocksdb_num_to_add.cc` | prints RocksDB's own `GetNumToAdd(2^k)` by compiling the real `util/ribbon_config.cc` at the pinned commit; output in `data/large/rocksdb_num_to_add.txt`. |
+| `large_m.py` | scores the measured N against chain, closed form and RocksDB -> `results/large_m.txt`, `results/large_m.json`, `data/large/curves.json`. |
+| `make_fig3.py` | `figures/fig3_large_filters.png`. |

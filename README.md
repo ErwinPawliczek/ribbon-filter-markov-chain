@@ -40,6 +40,34 @@ For $`m\ge2^{20}`$ the overhead has a Lambert-W closed form (bulk only; uses a f
 ```
 The overhead cost per doubling of $`m`$ is $`\ln 2\big/\big(w\,|d\theta/d\varepsilon|-d\ln(\theta^2G)/d\varepsilon\big)`$. It equals the rule of thumb $`1/(2w)`$ only where $`\varepsilon w\approx1/(1-\ln 2)\approx3.26`$. Over the plotted range $`\varepsilon w`$ goes from 1.4 to 9.6, so $`1/(2w)`$ only looks right in the middle. From the closed form, $`2w\times`$ (cost per doubling) is 0.89–0.98 at $`w=128`$ and 1.01–1.09 at $`w=64`$ for $`m=2^{20}\ldots2^{28}`$ (`results/extrapolate.txt`).
 
+## Large filters
+
+RocksDB's header says "Look-up tables are required because we don't have good formulas" (`util/ribbon_config.h`). Beyond the tables (m > 2^17) it uses a straight line, `GetFactorForLarge`: overhead grows by a fixed 0.0038 (w = 128) or 0.0083 (w = 64) per doubling. We ran the bit-exact simulator out to m = 2^30 slots (1130 add-till-failure trials, smash off) and compared the measured overhead $`\varepsilon^*`$ with the zero-fit chain, the closed form and RocksDB's own configured overhead (computed with the real `ribbon_config.cc` @2cf19e04). Raw data: [`data/large/`](data/large/); numbers: [`results/large_m.txt`](results/large_m.txt).
+
+![Measured overhead up to 2^30 slots vs chain, closed form and RocksDB's rule](figures/fig3_large_filters.png)
+
+$`\varepsilon^*`$ in percent, with the measured 95% interval. \* = inside that interval.
+
+| w | m | trials | target | measured | chain | closed form | RocksDB rule |
+|---|---|---|---|---|---|---|---|
+| 128 | 2^27 | 300 | 50% | 5.886 [5.824, 5.975] | 5.883\* | 5.881\* | 5.981 |
+| 128 | 2^28 | 200 | 50% | 6.228 [6.126, 6.342] | 6.234\* | 6.232\* | 6.361 |
+| 128 | 2^29 | 120 | 50% | 6.656 [6.547, 6.815] | 6.584\* | 6.582\* | 6.741\* |
+| 128 | 2^30 | 160 | 50% | 6.936 [6.849, 7.082] | 6.932\* | 6.930\* | 7.121 |
+| 128 | 2^27 | 300 | 5% | 7.230 [7.035, 7.662] | 7.195\* | 7.193\* | 7.409\* |
+| 128 | 2^28 | 200 | 5% | 7.466 [7.258, 7.847] | 7.542\* | 7.540\* | 7.789\* |
+| 128 | 2^29 | 120 | 5% | 7.643 [7.506, 8.281] | 7.888\* | 7.887\* | 8.169\* |
+| 128 | 2^30 | 160 | 5% | 7.910 [7.778, 8.634] | 8.235\* | 8.233\* | 8.549\* |
+| 64 | 2^28 | 200 | 50% | 14.965 [14.837, 15.222] | 15.138\* | 15.131\* | 15.447 |
+| 64 | 2^29 | 120 | 50% | 15.941 [15.683, 16.405] | 15.935\* | 15.928\* | 16.277\* |
+| 64 | 2^30 | 30 | 50% | 17.253 [16.946, 17.796] | 16.736 | 16.728 | 17.107\* |
+| 64 | 2^28 | 200 | 5% | 17.564 [17.205, 18.666] | 18.151\* | 18.144\* | 18.527\* |
+| 64 | 2^29 | 120 | 5% | 18.859 [18.150, 19.394] | 18.963\* | 18.956\* | 19.357\* |
+
+* **The chain holds up to 2^30.** It is inside the measured interval in 12 of the 13 rows (and the closed form in the same 12). The one miss is w = 64, m = 2^30, 50%: only 30 trials, and the measured median sits above both the chain and RocksDB's rule. With so few trials we treat that point as **unresolved**, not as evidence against the chain.
+* **RocksDB's straight-line rule runs slightly high.** At the 50% target it is above the measured interval at w = 128 for m = 2^27, 2^28 and 2^30, and at w = 64 for 2^28. Pooled over all large sizes, builds at RocksDB's configured number of keys failed 332/780 = 42.6% [39.1%, 46.1%] of the time at w = 128 (kOneIn2 target 50%) and 21/780 = 2.7% [1.7%, 4.1%] at its kOneIn20 target of 5%. The chain predicts 41.3% and 3.1%.
+* **Space.** At w = 128, m = 2^30, RocksDB's 50%-target overhead is 7.121% against a measured 6.936% [6.849, 7.082]: about 0.19 pp [0.04, 0.27] of over-allocation, roughly 1.9 MB per billion keys at 8 result bits. At the 5% target the measured interval is wide and contains RocksDB's value, so there is no demonstrated saving there. The practical saving is small; the value of the formula is that it replaces a hand-tuned extrapolation with a derivation that covers any width, size and failure target without new simulations.
+
 ## Scorecard
 
 "Strict" = predicted value inside the measured 95% interval. "Widened" = that interval widened by one key (or by 0.005 percentage points for the closed form). Measured data: [`data/TARGETS.md`](data/TARGETS.md).
@@ -60,7 +88,7 @@ In fig1, for $`m\ge2^{14}`$ the chain is within 0.17 percentage points of the si
 
 * **Not proved.** The Markov property is a numerical statement (above). The exactness of the lemmas is for each ingredient, not for their composition.
 * **No closed form for the top of $`G(\theta)`$.** $`G`$ splits into a closed-form part and a boundary-layer part that is solved numerically; the compact expression for $`G`$ is a fit (within 0.45% of the chain for $`\theta\le0.4`$). The chain itself has no fitted parameters.
-* **Practical gain is small.** At $`m=2^{30}`$ the closed form is 0.15–0.55 pp below RocksDB's linear `GetFactorForLarge` extrapolation ($`w\in\{64,128\}`$; `results/extrapolate.txt`). That is an extrapolation: the simulations stop at $`2^{26}`$.
+* **Practical gain is small.** The simulations now reach $`2^{30}`$ (see [Large filters](#large-filters)). At w = 128, m = 2^30 the measured 50%-target overhead is 0.19 pp [0.04, 0.27] below RocksDB's linear `GetFactorForLarge` rule (about 1.9 MB per billion keys at 8 result bits); at the 5% target RocksDB's value is inside the measured interval. One point, w = 64 at 2^30 (30 trials), is unresolved.
 * **Fixed $`n`$ vs Poisson.** With a fixed number of keys the columns are multinomial, not independent Poisson. Treating them as Poisson overstates the failure rate, and the overstatement grows as the failure chance shrinks: $`\Lambda_{\rm fixed}/\Lambda_{\rm Poisson}`$ is 0.96 at $`P\approx0.5`$ and 0.77 at $`P\approx0.03`$ ($`w=128`$, $`m=2^{16}`$). The chain handles this exactly through a contour integral (`results/fixed_n_effect.txt`).
 * **Small filters.** For $`m<2^{14}`$ and $`w=16`$ the measured intervals are wide, and a strict count there is the honest one.
 
@@ -86,8 +114,8 @@ Every number quoted above is in [`results/`](results/); [`code/README.md`](code/
 
 * [`DERIVATION.md`](DERIVATION.md): the derivation, with status labels (proved / numerically exact / verified / heuristic / fitted) and an open-questions list.
 * `code/`: chain (`chain.py`, `rchain2.py`, independent `mychain.py`), scoring, figures, bit-exact simulator (`common.h`, `real_vs_reimpl.cc`).
-* `data/`: measured targets ([`TARGETS.md`](data/TARGETS.md)), RocksDB table values, decay fits, raw add-till-failure samples (`raw/addtillfail_N.tar.gz`).
-* `figures/`: fig1 (above) and fig2.
+* `data/`: measured targets ([`TARGETS.md`](data/TARGETS.md)), RocksDB table values, decay fits, raw add-till-failure samples (`raw/addtillfail_N.tar.gz`, and `large/` for 2^27–2^30).
+* `figures/`: fig1 (above), fig2 and fig3 (large filters).
 
 ## Credit and license
 
